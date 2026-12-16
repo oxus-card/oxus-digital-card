@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="400" viewBox="0 0 800 400">
 <defs>
-<linearGradient id="bg" x2="1" y2="0.45"><stop stop-color="#08244f"/><stop offset=".6" stop-color="#034b79"/><stop offset="1" stop-color="#007873"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1.12" y2=".84"><stop stop-color="#00509C"/><stop offset=".22" stop-color="#00569E"/><stop offset=".53" stop-color="#0D738E"/><stop offset=".78" stop-color="#178C81"/><stop offset="1" stop-color="#28A474"/></linearGradient>
 <clipPath id="portrait"><circle cx="169" cy="193" r="113"/></clipPath>
 </defs>
 <rect width="800" height="400" fill="url(#bg)"/>
-<g fill="none" stroke="#8bf4dd" stroke-opacity=".15" stroke-width="2"><circle cx="792" cy="15" r="150"/><circle cx="792" cy="15" r="186"/><circle cx="792" cy="15" r="222"/></g>
 <circle cx="169" cy="193" r="119" fill="#fff"/>
 <image clip-path="url(#portrait)" x="-227.5" y="-182.5" width="566" height="998" xlink:href="reference-card.png"/>
 <g font-family="Noto Sans CJK KR, sans-serif" fill="white">
@@ -12,5 +11,5 @@
 <text x="329" y="173" font-size="69" font-weight="bold" letter-spacing="3">송병주</text>
 <text x="554" y="170" font-size="36">차장</text>
 <text x="333" y="230" font-size="28" fill="#e6f5ff">Brian Song  |  Sales Manager</text>
-<g font-size="26" text-anchor="middle"><rect x="333" y="265" width="167" height="56" rx="12" fill="white" fill-opacity=".14"/><text x="416" y="302">사회복지사</text>
-<rect x="512" y="265" width="167" height="56" rx="12" fill="white" fill-opacity=".14"/><text x="595" y="302">요양보호사</text></g></g></svg>
+<g font-size="26" text-anchor="middle"><rect x="333" y="265" width="167" height="56" rx="12" fill="#95D9EF" style="mix-blend-mode:soft-light"/><text x="416" y="302">사회복지사</text>
+<rect x="512" y="265" width="167" height="56" rx="12" fill="#95D9EF" style="mix-blend-mode:soft-light"/><text x="595" y="302">요양보호사</text></g></g></svg>
