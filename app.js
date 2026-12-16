@@ -131,7 +131,7 @@
             Kakao.Share.sendDefault({
               objectType: 'feed',
               content: {
-                title: '송병주님의 명함을 확인하세요.',
+                title: '옥서스는 언제 어디서든\n산소치료 렌탈 서비스를 제공합니다.',
                 imageUrl: new URL('assets/share.png', url).href,
                 imageWidth: 800,
                 imageHeight: 400,
