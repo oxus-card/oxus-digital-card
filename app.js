@@ -88,7 +88,7 @@
     nativeShare.hidden = false;
     nativeShare.addEventListener('click', async () => {
       try {
-        await navigator.share({title:'옥서스 송병주 차장',text:'Brian Song · Sales Manager',url:getUrl()});
+        await navigator.share({title:'옥서스 송병주 차장',text:'안녕하세요. 옥서스 송병주입니다.',url:getUrl()});
       } catch (error) {
         if (error.name !== 'AbortError') notify('공유가 열리지 않으면 명함 링크를 복사해 주세요.');
       }
