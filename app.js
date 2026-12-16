@@ -95,6 +95,19 @@
     });
   }
   const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const saveDialog = document.getElementById('save-dialog');
+  if (mobile && typeof saveDialog?.showModal === 'function') {
+    const saveTrigger = document.getElementById('save-trigger');
+    const android = /Android/i.test(navigator.userAgent);
+    document.getElementById('save-ios').hidden = android;
+    document.getElementById('save-android').hidden = !android;
+    document.getElementById('open-vcard').href = saveTrigger.href;
+    saveTrigger.setAttribute('aria-haspopup', 'dialog');
+    saveTrigger.addEventListener('click', event => {
+      event.preventDefault();
+      openDialog('save-dialog');
+    });
+  }
   function bindMap(id, scheme, fallback, androidPackage) {
     const element = document.getElementById(id);
     element.href = fallback;

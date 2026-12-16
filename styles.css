@@ -10,3 +10,11 @@ dialog{width:calc(100% - 32px);max-width:400px;max-height:calc(100svh - 48px);pa
 @media(max-width:520px){.page{padding:20px 14px 22px;justify-content:flex-start}.business-card{border-radius:25px}.profile{padding:25px 25px 29px}.brand-row{margin-bottom:31px}.logo-en{width:99px}.logo-ko{width:115px}.identity{grid-template-columns:minmax(0,1fr) 140px;gap:10px}.portrait{width:140px}.english-name{font-size:15px}h1{font-size:33px}.qualifications{gap:5px}.qualifications li{font-size:10px;padding:6px 8px}.contact-section{padding:7px 20px 10px}.contact-row{gap:12px;min-height:88px}.contact-value{font-size:19px}.contact-label>span{font-size:9px}.address{font-size:14px}.card-actions{padding:18px 21px 21px}.page-signature{margin-top:18px}}
 @media(max-width:360px){.page{padding:12px 10px 20px}.profile{padding:22px 22px 26px}.identity{grid-template-columns:minmax(0,1fr) 113px}.portrait{width:113px}.brand-row{margin-bottom:27px}.logo-en{width:90px}.logo-ko{width:104px}h1{font-size:31px}.qualifications{max-width:130px}.contact-section{padding-inline:16px}.contact-row{gap:10px}.contact-icon{width:31px;height:34px;border-radius:10px}.contact-value{font-size:17px}.contact-label>span{display:none}.address{font-size:13px}.address-detail{font-size:11px}.card-actions{padding-inline:16px;gap:8px}.action{font-size:12px;gap:6px}dialog{padding:23px 18px}.option small{font-size:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.save-steps ol{list-style:none;padding:0;margin:21px 0;counter-reset:step;display:grid;gap:15px}
+.save-steps li{position:relative;padding-left:32px;counter-increment:step;font-size:14px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+.save-steps li::before{content:counter(step);position:absolute;left:0;top:0;width:23px;height:23px;display:grid;place-items:center;border-radius:50%;background:#e9f4fc;color:#065ca5;font-weight:700;font-size:12px}
+.save-steps small{display:block;margin-top:5px;color:#536879;font-size:13px}
+.save-steps b{color:#075b9e}
+.save-steps svg{width:17px;height:17px;vertical-align:-3px}
+#open-vcard{font-size:15px;min-height:48px}

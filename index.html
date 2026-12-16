@@ -18,9 +18,9 @@
   <meta property="og:url" content="https://oxus-card.github.io/oxus-digital-card/">
   <link rel="canonical" href="https://oxus-card.github.io/oxus-digital-card/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script src="config.js?v=2" defer></script>
-  <script src="app.js?v=7" defer></script>
+  <script src="app.js?v=8" defer></script>
 </head>
 <body>
   <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -84,13 +84,35 @@
       </section>
 
       <footer class="card-actions">
-        <a class="action primary" href="assets/brian-song.vcf?v=3" type="text/vcard"><svg><use href="#i-save"/></svg>연락처 저장</a>
+        <a class="action primary" id="save-trigger" href="assets/brian-song.vcf?v=3" type="text/vcard"><svg><use href="#i-save"/></svg>연락처 저장</a>
         <button class="action secondary" id="share-trigger" type="button" aria-haspopup="dialog"><svg><use href="#i-share"/></svg>명함 공유</button>
       </footer>
     </article>
     <p class="page-signature">OXUS <span>·</span> DIGITAL BUSINESS CARD</p>
   </main>
 
+  <dialog id="save-dialog" aria-labelledby="save-title">
+    <div class="dialog-head">
+      <div><p class="eyebrow">옥서스 송병주 차장</p><h2 id="save-title">연락처 저장 방법</h2></div>
+      <button class="close-button" type="button" data-close aria-label="닫기"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="save-steps" id="save-ios">
+      <ol>
+        <li>아래 <b>연락처 파일 열기</b>를 눌러 주세요.</li>
+        <li>미리보기 오른쪽 위 <b><svg aria-hidden="true"><use href="#i-share"/></svg> 공유</b>를 누르세요.</li>
+        <li>앱 목록에서 <b>연락처</b>를 선택하세요.<small>안 보이면 앱 목록을 왼쪽으로 밀어 맨 끝의 <b>더 보기(···)</b>를 누르세요.</small></li>
+        <li><b>새로운 연락처 생성 → 완료</b>를 누르세요.</li>
+      </ol>
+    </div>
+    <div class="save-steps" id="save-android" hidden>
+      <ol>
+        <li>아래 <b>연락처 파일 열기</b>를 눌러 주세요.</li>
+        <li>파일이 다운로드되면 <b>다운로드 알림</b>을 눌러 여세요.<small>갤럭시에서는 <b>내 파일 → 다운로드</b>에서도 brian-song.vcf를 열 수 있어요.</small></li>
+        <li><b>연락처</b> 앱에서 저장할 계정을 선택하고 <b>가져오기</b> 또는 <b>저장</b>을 누르세요.</li>
+      </ol>
+    </div>
+    <a class="action primary" id="open-vcard" href="assets/brian-song.vcf?v=3" type="text/vcard"><svg aria-hidden="true"><use href="#i-save"/></svg>연락처 파일 열기</a>
+  </dialog>
   <dialog id="email-dialog" aria-labelledby="email-title">
     <div class="dialog-head"><div><p class="eyebrow">E-MAIL</p><h2 id="email-title">메일 보내기</h2></div><button class="close-button" type="button" data-close aria-label="닫기"><svg><use href="#i-close"/></svg></button></div>
     <p class="dialog-subtitle">bjsong@oxus.co.kr</p>
