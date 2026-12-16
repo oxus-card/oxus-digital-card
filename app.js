@@ -1,8 +1,17 @@
 (() => {
   'use strict';
   const email = 'bjsong@oxus.co.kr';
-  const street = '서울시 광진구 광나루로56길 85';
-  const address = street + ', 2층 5호 (구의동 강변테크노마트)';
+  // Use the address printed on the card for the map dialog and clipboard.
+  const lines = document.querySelector('#map-trigger .address').cloneNode(true);
+  lines.querySelectorAll('br').forEach(br => br.replaceWith('\n'));
+  const parts = lines.textContent.split('\n').map(line => line.trim()).filter(Boolean);
+  const street = parts[0];
+  const detail = document.querySelector('#map-trigger .address-detail').textContent.trim();
+  const address = [...parts, detail].filter(Boolean).join('\n');
+  const mapSubtitle = document.querySelector('#map-dialog .dialog-subtitle');
+  const building = document.createElement('span');
+  building.textContent = detail;
+  mapSubtitle.replaceChildren(parts.join(', '), document.createElement('br'), building);
   const getUrl = () => {
     const canonical = document.querySelector('link[rel="canonical"]').getAttribute('href');
     if (/^https?:\/\//.test(canonical) && !canonical.includes('__SITE_URL__')) return canonical;
