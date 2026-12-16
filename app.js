@@ -131,8 +131,8 @@
             Kakao.Share.sendDefault({
               objectType: 'feed',
               content: {
-                title: '옥서스는 언제 어디서든\n산소치료 렌탈 서비스를 제공합니다.',
-                imageUrl: new URL('assets/share.png?v=2', url).href,
+                title: '옥서스는 언제 어디서든 산소치료 렌탈 서비스를 제공합니다.',
+                imageUrl: new URL('assets/share.png?v=3', url).href,
                 imageWidth: 800,
                 imageHeight: 400,
                 link

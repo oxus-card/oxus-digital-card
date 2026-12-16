@@ -4,7 +4,7 @@
 <clipPath id="portrait"><circle cx="169" cy="193" r="113"/></clipPath>
 </defs>
 <rect width="800" height="400" fill="url(#bg)"/>
-<circle cx="169" cy="193" r="119" fill="#fff"/>
+<circle cx="169" cy="193" r="119" fill="#fff" fill-opacity="0.3"/>
 <image clip-path="url(#portrait)" x="-227.5" y="-182.5" width="566" height="998" xlink:href="reference-card.png"/>
 <g font-family="Noto Sans CJK KR, sans-serif" fill="white">
 <text x="333" y="87" font-weight="bold" font-size="29" letter-spacing="2" fill="#89f1dc">OXUS  ·  옥서스</text>
