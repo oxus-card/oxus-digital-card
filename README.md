@@ -4,7 +4,7 @@
 
 ## 웹사이트
 
-GitHub Pages 공개 주소: https://seoya13.github.io/oxus-digital-card/
+GitHub Pages 공개 주소: https://oxus-card.github.io/oxus-digital-card/
 
 ## 기능
 
@@ -37,19 +37,19 @@ GitHub Pages 공개 주소: https://seoya13.github.io/oxus-digital-card/
 | app.js | 메일/지도 선택, 복사와 공유 기능 |
 | config.js | 선택 사항인 카카오 JavaScript 키 |
 | assets/brian-song.vcf | 저장할 연락처 정보 |
-| assets/reference-card.png | 제공받은 명함 이미지, 로고/사진 및 공유 미리보기에 사용 |
+| assets/reference-card.png | 제공받은 명함 이미지, 로고/사진에 사용 |
 
 연락처를 바꾸면 index.html, app.js, assets/brian-song.vcf를 함께 수정하세요.
 저장소 이름이나 도메인이 바뀌면 index.html의 canonical 및 og:url, og:image도 수정하세요.
 
-## 카드형 카카오톡 공유 (선택)
+## 카드형 카카오톡 공유
 
 키 없이도 명함 URL을 복사해 카톡에 붙여넣을 수 있습니다.
-공유 메뉴에 별도의 카카오톡 카드형 공유 버튼을 추가하려면:
+버튼이 있는 카드는 명함 공유 → 카카오톡으로 공유를 선택하세요. 공유 이미지 파일은 assets/share.png(800×400)입니다.
 
 1. https://developers.kakao.com/ 에서 앱을 등록합니다.
-2. JavaScript SDK 도메인에 `https://seoya13.github.io`를 등록합니다.
-3. 제품 링크 관리의 웹 도메인에 `https://seoya13.github.io`와 `https://www.oxus.co.kr`를 등록합니다.
+2. JavaScript SDK 도메인에 `https://oxus-card.github.io`를 등록합니다.
+3. 제품 링크 관리의 웹 도메인에 `https://oxus-card.github.io`를 등록합니다.
 4. config.js의 kakaoJavaScriptKey에 **JavaScript 키**를 넣습니다. Admin/REST API 키는 넣지 않습니다.
 
 공유 미리보기가 이전 이미지로 보이면 카카오디벨로퍼스의 URL 메타정보 관리에서 캐시를 초기화하세요.

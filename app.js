@@ -126,7 +126,19 @@
         button.hidden = false;
         button.addEventListener('click', () => {
           try {
-            Kakao.Share.sendDefault({objectType:'feed',content:{title:'옥서스 송병주 차장 | Brian Song',description:'Sales Manager · 사회복지사 · 요양보호사',imageUrl:new URL('assets/reference-card.png',getUrl()).href,imageWidth:566,imageHeight:998,link:{mobileWebUrl:getUrl(),webUrl:getUrl()}},buttons:[{title:'명함 보기',link:{mobileWebUrl:getUrl(),webUrl:getUrl()}},{title:'홈페이지',link:{mobileWebUrl:'https://www.oxus.co.kr/',webUrl:'https://www.oxus.co.kr/'}}]});
+            const url = getUrl();
+            const link = { mobileWebUrl: url, webUrl: url };
+            Kakao.Share.sendDefault({
+              objectType: 'feed',
+              content: {
+                title: '송병주님의 명함을 확인하세요.',
+                imageUrl: new URL('assets/share.png', url).href,
+                imageWidth: 800,
+                imageHeight: 400,
+                link
+              },
+              buttons: [{ title: '명함 확인', link }]
+            });
           } catch (_) { notify('카카오톡 공유가 열리지 않으면 명함 링크를 복사해 주세요.'); }
         });
       } catch (_) { /* Keep working link-sharing options available. */ }
