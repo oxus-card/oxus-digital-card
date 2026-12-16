@@ -154,7 +154,7 @@
               templateId: 140053,
               templateArgs: {
                 NAME: '송병주',
-                IMAGE: new URL('assets/share.png?v=3', url).href,
+                IMAGE: new URL('assets/share.png?v=4', url).href,
                 CARD_PATH: cardPath
               }
             });
